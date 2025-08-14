@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+     <!--================= FAVICON =================-->
+    <link rel="shortcut icon" href="images/favicon.jpg">
+
+    <!--================= REMIXICONS =================-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    
+    <!--================= SWIPER CSS =================-->
+    <link rel="stylesheet" href="assets/swiper-bundle.min.css">
+    <!--================= CSS =================-->
+    <link rel="stylesheet" href="temoi.css">
+
+    <title>Instant-Plaisir</title>
+
+</head>
+<body>
+        <!--============== HEADER ==============-->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">Instant-Plaisir</a>
+             <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="index.html" class="nav__link">ACCUEIL</a>
+                    </li>
+
+                     <li class="nav__item">
+                        <a href="propos.html" class="nav__link">A PROPOS</a>
+                    </li>
+
+                     <li class="nav__item">
+                        <a href="produit.html" class="nav__link">PRODUITS</a>
+                    </li>
+
+                     <li class="nav__item">
+                        <a href="temoi.html" class="nav__link">TEMOIGNAGES</a>
+                    </li>
+                </ul>
+
+                <!-- Close button -->
+                <div class="nav__close" id="nav-close">
+                    <i class="ri-close-line" style="color: hsl(0, 0%, 60%);"></i>
+                </div>
+            </div>
+
+            <div class="nav__actions">
+                <!-- Toggle button -->
+                <div class="nav__toggle" id="nav-toggle">
+                    <i class="ri-menu-fill" style="color:hsl(0, 0%, 60%);"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="testimonial">
+        <h2 class="testimonial__title">AVIS DES CLIENTS</h2>
+
+        <div class="testimonial__swiper container swiper">
+            <div class="swiper-wrapper">
+                <article class="testimonial__card swiper-slide">
+                    <img src="images/avatar-1.jpg" alt="image" class="testimonial__img">
+
+                    <h3 class="testimonial__name">Jean-Aimé</h3>
+
+                    <div class="testimonial__rating">
+                        <div class="testimonial__stars">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>                            
+                            <i class="ri-star-half-fill"></i>
+                            <i class="ri-star-line"></i>
+                        </div>
+                        <h3 class="testimonial__number">5.0</h3>
+                    </div>
+
+                    <p class="testimonial__description">
+                        C'est de la bonne qualité. À petit prix en plus.
+                    </p>
+                </article>
+
+                <article class="testimonial__card swiper-slide">
+                        <img src="images/avatar-2.jpg" alt="image" class="testimonial__img">
+
+                        <h3 class="testimonial__name">Estelle</h3>
+
+                        <div class="testimonial__rating">
+                            <div class="testimonial__stars">
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-line"></i>
+                                <i class="ri-star-line"></i>
+                            </div>
+                            <h3 class="testimonial__number">5.0</h3>
+                        </div>
+
+                        <p class="testimonial__description">
+                            C'est nickel et satisfaisant.
+                        </p>
+                </article>
+
+                <article class="testimonial__card swiper-slide">
+                        <img src="images/avatar-3.jpg" alt="image" class="testimonial__img">
+
+                        <h3 class="testimonial__name">Boukar</h3>
+
+                        <div class="testimonial__rating">
+                            <div class="testimonial__stars">
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                            </div>
+                            <h3 class="testimonial__number">5.0</h3>
+                        </div>
+
+                        <p class="testimonial__description">
+                            Le produit est d'autant plus top que ceux qui le vendent, en plus,
+                             ils se rassurent que les produits expédés sont bien arrivés à destination.
+                        </p>
+                </article>
+
+                <article class="testimonial__card swiper-slide">
+                        <img src="images/avatar-4.jpg" alt="image" class="testimonial__img">
+
+                        <h3 class="testimonial__name">Emma Blanche</h3>
+
+                        <div class="testimonial__rating">
+                            <div class="testimonial__stars">
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>                                
+                                <i class="ri-star-half-fill"></i>
+                            </div>
+                            <h3 class="testimonial__number">5.0</h3>
+                        </div>
+
+                        <p class="testimonial__description">
+                            Bon timing pour ce qui est de la livraison.
+                            Le produit est sans effet secondaire et procure un certain plaisir à l'acte sexuel.
+                        </p>
+                </article>
+            </div>
+
+            <!-- Pagination -->
+             <div class="swiper-pagination"></div>
+
+             <!-- Navigation buttons -->
+              <div class="swiper-button-prev">
+                <i class="ri-arrow-left-long-line"></i>
+              </div>
+
+              <div class="swiper-button-next">
+                <i class="ri-arrow-right-long-line"></i>
+              </div>
+        </div>
+    </section>
+
+    <!--============== SWIPER JS ==============-->
+    <script src="assets/swiper-bundle.min.js"></script>
+
+    <!--============== MAIN JS ==============-->
+    <script src="assets/temoi.js"></script>
+</body>
+</html>

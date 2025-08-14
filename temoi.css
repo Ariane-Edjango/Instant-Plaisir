@@ -1,0 +1,324 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@400;600&family=Unbounded:wght@700&00&display=swap');
+
+/*====== VARIABLES CSS =======*/
+:root{
+    --header-height: 3.5rem;
+
+    /*====== Colors =======*/
+    --first-color: hsl(0, 0%, 0%);
+    --second-color: hsl(0, 0%, 60%);
+    --title-color: hsl(220, 20%, 8%);
+    --text-color: hsl(220, 8%, 35%);
+    --white-color: hsl(0, 0%, 100%);
+    --body-color: hsl(0, 0%, 0%);
+    --container-color: hsl(230, 12%, 8%);
+
+    /*====== Font and typography =======*/
+
+    --body-font: "Montserrat", sans-serif;
+    --second-font: "Unbounded", sans-serif;
+    --h1-font-size: 1.5rem;
+    --h2-font-size: 1rem;
+    --normal-font-size: .938rem;
+
+    /*======= Font weight =======*/
+    --font-regular: 400;
+    --font-semi-bold: 600;
+
+    /*======= z index =======*/
+    --z-fixed: 100;
+    --z-tooltip: 10;
+}
+
+/*========== Responsive typography ===========*/
+@media screen and (min-width: 1152px) {
+    :root{
+        --h1-font-size: 2.25rem;
+        --h3-font-size: 1.25rem;
+        --normal-font-size: 1rem;
+    }
+}
+
+/*========== BASE ===========*/
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background-color: var(--body-color);
+    font-size: var(--normal-font-size);
+    font-family: var(--body-font);
+    color: var(--text-color);
+}
+
+h1, h2, h3, h4{
+    font-family: var(--second-font);
+    color: var(--title-color);
+}
+ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+img{
+   display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/*======== REUSABLE CSS CLASSES ========*/
+.container{
+    max-width: 1120px;
+    margin-inline: 1.5rem;
+}
+.main{
+   overflow: hidden;
+}
+
+/*======== HEADER AND NAV ========*/
+.header{
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    background-color: var(--first-color);
+    z-index: var(--z-fixed);
+    transition: background-color .3s, box-shadow .3s;
+}
+
+.nav{
+    position: relative;
+    height: var(--header-height);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav__logo{
+    color: var(--white-color);
+    font-weight: var(--font-semi-bold);
+    letter-spacing: 3px;
+}
+
+.nav__toggle,
+.nav__close,
+.nav__actions{
+    display: flex;
+    font-size: 1.25rem;
+    color: var(--white-color);
+    cursor: pointer;
+}
+
+.nav__actions{
+    column-gap: .5rem;
+}
+
+/*===== Navigation for mobile devices =====*/
+@media screen and (max-width: 1023px){
+    .nav__menu{
+        position: fixed;
+        top: 0;
+        right: -100%; /*left*/
+        background-color: var(--first-color);
+        border-bottom: 1px solid var(--white-color);
+        width: 80%;
+        height: 100%;
+        box-shadow: -2px 0 12px hsla(0, 0%, 0%, .2);
+        padding: 6rem 3rem 0;
+        transition: right .4s;
+    }
+}
+
+.nav__list{
+    display: flex;
+    flex-direction: column;
+    row-gap: 3rem;
+    text-align: center;
+}
+
+.nav__link{
+    color: var(--first-color-light);
+    font-weight: var(--font-semi-bold);
+    letter-spacing: 3px;
+    transition: color .3s;
+}
+
+.nav__link:hover{
+    color: var(--white-color);
+}
+
+.nav__close{
+    position: absolute;
+    top: 1.15rem;
+    right: 1.5rem;
+}
+
+/* Show menu */
+.show-menu{
+    right: 0;
+}
+
+/*======== TESTIMONIAL CARD ========*/
+.testimonial{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+
+.testimonial__swiper{
+    padding-bottom: 7rem;
+}
+
+.testimonial__title{
+    font-size: var(--h1-font-size);
+    text-align: center;
+    margin-bottom: 3rem;
+    color: var(--white-color);
+}
+.testimonial__card{
+    width: 280px;
+    background-color: var(--container-color);
+    box-shadow: 0 8px 16px hsla(265, 75%, 4%, .1);
+    padding: 2rem 1.5rem 3rem;
+    border-radius: 1.5rem;
+    text-align: center;
+}
+
+.testimonial__img{
+    width: 100px;
+    border-radius: 4rem;
+    border: 4px solid var(--first-color);
+    margin: 0 auto .5rem;
+}
+
+.testimonial__name{
+    color: var(--white-color);
+    font-size: var(--h3-font-size);
+    margin-bottom: 2rem;
+}
+
+.testimonial__rating{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: .25rem;
+}
+
+.testimonial__stars i{
+    font-size: 1rem;
+    color: var(--white-color);
+}
+
+.testimonial__number{
+    color: var(--white-color);
+    font-size: var(--h3-font-size);
+}
+
+/*======== Swiper class ========*/
+.testimonial .swiper-pagination-bullets{
+    bottom: 4rem;
+}
+.testimonial .swiper-pagination-bullet{
+    background-color: var(--white-color);
+    transition: opacity .4s;
+}
+
+.testimonial .swiper-button-prev{
+    left: calc(50% - 3rem);
+}
+
+.testimonial .swiper-button-next{
+    right: calc(50% - 3rem);
+}
+
+.testimonial .swiper-button-prev::after,
+.testimonial .swiper-button-next::after{
+    content: '';
+}
+
+.testimonial :is(.swiper-button-prev, .swiper-button-next){
+    top: initial;
+    bottom: 0;
+    width: 2.5rem;
+    height: 2.5rem;
+    background-color: var(--white-color);
+    color: black;
+    border-radius: 50%;
+    font-size: 1.5rem;
+}
+
+/*======== BREAKPOINTS ========*/
+/* For small devices */
+@media screen and (max-width: 330px){
+    .container{
+        margin-inline: 1rem;
+    }  
+}    
+
+@media screen and (max-width: 300px){
+    .testimonial__title{
+        font-size: 1.25rem;
+    }
+    .testimonial__card{
+        width: 240px;
+        padding-inline: 1rem;
+    }
+}
+
+/*For medium devices */
+@media screen and (min-width: 768px){
+    .nav__menu{
+        width: 50%;
+    }
+}
+
+@media screen and (min-width: 640px){
+    .testimonial__swiper{
+        max-width: 640px;        
+    }
+}
+
+/*For large devices */
+@media screen and (min-width: 1152px){
+    .container{
+        margin-inline: auto;
+    }
+
+    .nav{
+        height: calc(var(--header-height) + 2rem);
+    }
+    .nav__toggle,
+    .nav__close{
+        display: none;
+    }
+    .nav__menu{
+        width: 100%;
+    }
+    .nav__list{
+        flex-direction: row;
+        justify-content: center;
+        column-gap: 4rem;
+    }
+    .nav__actions{
+        font-size: 1.5rem;
+        column-gap: 1rem;
+    }      
+}
+
+@media screen and (min-width: 1150px){
+    .testimonial__swiper{
+        max-width: 760px;
+    }
+    .testimonial__title{
+        margin-bottom: 4rem;
+    }
+    .testimonial__number{
+        font-size: var(--normal-font-size);
+    }
+}
