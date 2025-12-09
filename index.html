@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--================= FAVICON =================-->
+    <link rel="shortcut icon" href="images/favicon.jpg">
+
+    <!--================= REMIXICONS =================-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/3.5.0/remixicon.min.css">
+
+    <!--================= SWIPER CSS =================-->
+    <link rel="stylesheet" href="main/swiper-bundle.min.css">
+
+    <!--================= CSS =================-->
+    <link rel="stylesheet" href="style.css">
+    <title>Instant-Plaisir</title>
+</head>
+<body>
+    <!--============== HEADER ==============-->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">Instant-Plaisir</a>
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="index.html" class="nav__link">ACCUEIL</a>
+                    </li>
+
+                     <li class="nav__item">
+                        <a href="#about" class="nav__link">A PROPOS</a>
+                    </li>
+
+                     <li class="nav__item">
+                        <a href="produit.html" class="nav__link">PRODUITS</a>
+                    </li>
+                </ul>
+
+                <!-- Close button -->
+                <div class="nav__close" id="nav-close">
+                    <i class="ri-close-line"></i>
+                 </div>
+            </div>
+
+            <!-- Toggle button -->
+             <div class="nav__toggle" id="nav-toggle">
+                <i class="ri-menu-fill"></i>
+             </div>
+        </nav>
+    </header>
+    
+     <!--============== MAIN ==============-->
+    <main class="main">
+
+        <!--============== HOME ==============-->
+        <section class="home">
+            <div class="home__container container">
+                <div class="home__data">
+                    <div class="home__content">
+                        
+                        <h1 class="home__title">
+                            Gel intime<br>
+                            Lubrifiant à eau <br>
+                            Pour plus de plaisir
+                        </h1>
+
+                        <h3 class="home__price">3500Francs</h3>
+                    </div>
+
+                    <a href="commande.html" class="home__button">
+                        COMMANDER
+                        <i class="ri-arrow-right-fill"></i>
+                    </a>
+                </div>
+
+                <div class="home__images">
+                    <div class="home__swiper swiper">
+                        <div class="swiper-wrapper">
+                            <article class="home__article swiper-slide">
+                                <img src="images/cmd-1.jpg" alt="image" class="home__img">
+                            </article>                          
+
+                            <article class="home__article swiper-slide">
+                                <img src="images/cmd-3.jpg" alt="image" class="home__img">
+                            </article>
+
+                            <article class="home__article swiper-slide">
+                                <img src="images/cmd-4.jpg" alt="image" class="home__img">
+                            </article>
+
+                            <article class="home__article swiper-slide">
+                                <img src="images/cmd-5.jpg" alt="image" class="home__img">
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- Pagination -->
+                     <div class="swiper-pagination"></div>
+                </div>
+
+                 <div class="home__info">
+                    <img src="images/cmd-border.jpg" alt="image" class="home__info-img">
+
+                    <div class="home__info-content">
+                        <p class="home__info-description">
+                            Faites la découverte des lubrifiants intimes à base d'eau pour plus de plaisir sexuel. 
+                        </p>
+
+                        <a href="produit.html" class="home__button-link">VOIR PLUS</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+         <!--=============== ABOUT ===============-->
+        <section class="about section" id="about">
+            <div class="about__container container grid">
+                <div class="about__data">
+                    <span class="section__subtitle">You'll Want To Try</span>
+                    <h2 class="section__title">Plus qu'un simple plaisir <br> Douceur, Confort, Sensualité</h2>
+
+                    <p class="about__description">
+                        Chaque moment d’intimité mérite une attention particulière. 
+                        Inspirés par le respect du corps, la douceur et le plaisir partagé, 
+                        nous mettons à votre disposition des lubrifiants de qualité pour enrichir vos expériences sensuelles. 
+                        Que ce soit pour intensifier les sensations, améliorer le confort ou raviver la complicité, 
+                        chaque formule est pensée pour sublimer vos instants les plus intimes. 
+                    </p>                    
+                </div>
+
+                <div class="about__images">
+                    <img src="images/about-image-1.jpg" alt="image" class="about__img-1">
+                    <img src="images/about-image-2.jpg" alt="image" class="about__img-2">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!--=============== FOOTER ===============-->
+    <footer class="footer">
+        <span class="footer__copy">
+            &#169; Tous Droits Réservé à Instant-Plaisir
+        </span>
+    </footer>
+    
+    <!--============== GSAP ==============-->
+    <script src="main/gsap.min.js"></script>
+
+    <!--=============== SCROLLREVEAL ===============-->
+    <script src="main/scrollreveal.min.js"></script>
+
+    <!--============== SWIPER JS ==============-->
+    <script src="main/swiper-bundle.min.js"></script>
+
+    <!--============== MAIN JS ==============-->
+    <script src="main/main.js"></script>
+</body>
+</html>

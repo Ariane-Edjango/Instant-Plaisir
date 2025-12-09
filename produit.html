@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+     <!--================= FAVICON =================-->
+    <link rel="shortcut icon" href="images/favicon.jpg">
+
+    <!--================= REMIXICONS =================-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.1.0/remixicon.min.css">
+
+    <!--================= SWIPER CSS =================-->
+    <link rel="stylesheet" href="js/swiper-bundle.min.css">
+
+    <!--================= CSS =================-->
+    <link rel="stylesheet" href="produit.css">
+    <title>Instant-Plaisir</title>
+</head>
+<body>
+    <!--============== HEADER ==============-->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">Instant-Plaisir</a>
+             <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="index.html" class="nav__link">ACCUEIL</a>
+                    </li>
+
+                     <li class="nav__item">
+                        <a href="index.html#about" class="nav__link">A PROPOS</a>
+                    </li>
+
+                     <li class="nav__item">
+                        <a href="produit.html" class="nav__link">PRODUITS</a>
+                    </li>
+                </ul>
+
+                <!-- Close button -->
+                <div class="nav__close" id="nav-close">
+                    <i class="ri-close-line" style="color: hsl(0, 0%, 60%);"></i>
+                </div>
+            </div>
+            <div class="nav__actions">
+                <!-- Toggle button -->
+                <div class="nav__toggle" id="nav-toggle">
+                    <i class="ri-menu-fill" style="color:hsl(0, 0%, 60%);"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!--============== MAIN ==============-->
+    <main class="main">
+        <!--============== HOME ==============-->
+        <section class="home">
+            <div class="home__container container">
+                <div class="home__content">
+                    <div class="home__circle">
+                        <div class="home__subtitle"></div>
+                        <h1 class="home__title">Instant-Plaisir</h1>
+                    </div>
+
+                    <div class="home__swiper swiper">
+                        <div class="swiper-wrapper">
+                            <article class="home__article swiper-slide">
+                                <img src="images/cmd-1.jpg" alt="image" class="home__img">
+                                
+                                <h2 class="home__product">Saveur fraise</h2>
+                                <h3 class="home__price">3000fr</h3>
+                            </article>
+
+                            <article class="home__article swiper-slide">
+                                <img src="images/cmd-3.jpg" alt="image" class="home__img">
+                                
+                                <h2 class="home__product">Saveur pomme</h2>
+                                <h3 class="home__price">3000fr</h3>
+                            </article>
+
+                            <article class="home__article swiper-slide">
+                                <img src="images/cmd-4.jpg" alt="image" class="home__img">
+                                
+                                <h2 class="home__product">Saveur cerise</h2>
+                                <h3 class="home__price">3000fr</h3>
+                            </article>
+
+                            <article class="home__article swiper-slide">
+                                <img src="images/cmd-5.jpg" alt="image" class="home__img">
+                                
+                                <h2 class="home__product">Saveur pastèque</h2>
+                                <h3 class="home__price">3000fr</h3>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- Navigation button -->
+                     <div class="swiper-button-prev">
+                        <i class="ri-arrow-left-line"></i>
+                     </div>
+
+                     <div class="swiper-button-next">
+                        <i class="ri-arrow-right-line"></i>
+                     </div>
+                </div>
+
+                <footer class="home__footer">
+                    <div class="home__social">
+                        
+                        <a href="https://api.whatsapp.com/send?phone=670859610&text=Hello, more informations!" target="_blank" class="home__social-link">
+                            <i class="ri-whatsapp-line"></i>
+                        </a>
+
+                        <a href="https://www.facebook.com/ariane.edjango" target="_blank" class="home__social-link">
+                            <i class="ri-facebook-circle-line"></i>
+                        </a>
+
+                        <a href="https://api.whatsapp.com/send?phone=658864130&text=Hello, more informations!" target="_blank" class="home__social-link">
+                            <i class="ri-whatsapp-fill"></i>
+                        </a> 
+                    </div>
+
+                    <div>
+                        <h3 class="home__contact">Livraison</h3>
+
+                        <address class="home__address">
+                            +237 689076939 <br> Cité Sic -Stade Marion - Douala - Cameroun <br>
+                            +237 692423451 <br> Biyem Assi - Sonel TKC - Yaoundé - Cameroun
+                        </address>
+                    </div>
+                </footer>
+            </div>
+        </section>
+    </main>
+    <!--============== SCROLLREVEAL ==============-->
+    <script src="js/scrollreveal.min.js"></script>
+
+    <!--============== SWIPER JS ==============-->
+    <script src="js/swiper-bundle.min.js"></script>
+
+    <!--============== MAIN JS ==============-->
+    <script src="js/main.js"></script>
+</body>
+</html>

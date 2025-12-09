@@ -1,0 +1,301 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+
+/*================== VARIABLES CSS ===============*/
+:root{
+    --header-height: 3.5rem;
+
+    /*====== Colors =======*/
+    --white-color: hsl(0, 0%, 100%);
+    --first-color: hsl(0, 0%, 0%);
+    --first-color-light: hsl(0, 0%, 60%);
+    --first-color-lighten: hsl(0, 0%, 28%);
+
+    /*====== Font and typography =======*/
+    --body-font: "Montserrat", sans-serif;
+    --biggest-font-size: 6rem;
+    --h3-font-size: 1rem;
+    --normal-font-size: .938rem;
+    --small-font-size: .813rem;
+
+    /*======= Font weight =======*/
+    --font-regular: 400;
+    --font-semi-bold: 600;
+
+    /*======= Font weight =======*/
+    --font-regular: 400;
+    --font-semi-bold: 600;
+
+    /*======= z index =======*/
+    --z-fixed: 100;
+    --z-tooltip: 10;
+}
+
+/*========== Responsive typography ===========*/
+@media screen and (min-width: 1152px) {
+    :root{
+        --h1-font-size: 2.25rem;
+        --h3-font-size: 1.25rem;
+        --normal-font-size: 1rem;
+    }
+}
+
+/*========== BASE ===========*/
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background-color: var(--first-color);
+    background: linear-gradient(to right, hsl(0, 0%, 0%), hsl(0, 0%, 0%));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 100vh;
+    font-size: var(--normal-font-size);
+    font-family: var(--body-font);
+    color: var(--white-color);
+}
+
+body,
+input,
+button{
+    font-size: var(--normal-font-size);
+    font-family: var(--body-font);
+}
+
+input,
+button{
+    border: none;
+    outline: none;
+}
+
+h1, h2, h3, h4{
+    font-family: var(--second-font);
+    color: var(--title-color);
+}
+ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+img{
+    max-width: 100%;
+    height: auto;
+}
+
+/*======== REUSABLE CSS CLASSES ========*/
+.container{
+    max-width: 1120px;
+    margin-inline: 1.5rem;
+}
+
+/*======== HEADER AND NAV ========*/
+.header{
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    background-color: var(--first-color);
+    z-index: var(--z-fixed);
+    transition: background-color .3s, box-shadow .3s;
+}
+
+.nav{
+    position: relative;
+    height: var(--header-height);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav__logo{
+    color: var(--white-color);
+    font-weight: var(--font-semi-bold);
+    letter-spacing: 3px;
+}
+
+.nav__toggle,
+.nav__close,
+.nav__actions{
+    display: flex;
+    font-size: 1.25rem;
+    color: var(--white-color);
+    cursor: pointer;
+}
+
+.nav__actions{
+    column-gap: .5rem;
+}
+
+/*===== Navigation for mobile devices =====*/
+@media screen and (max-width: 1023px){
+    .nav__menu{
+        position: fixed;
+        top: 0;
+        right: -100%; /*left*/
+        background-color: var(--first-color);
+        border-bottom: 1px solid var(--white-color);
+        width: 80%;
+        height: 100%;
+        box-shadow: -2px 0 12px hsla(0, 0%, 0%, .2);
+        padding: 6rem 3rem 0;
+        transition: right .4s;
+    }
+}
+
+.nav__list{
+    display: flex;
+    flex-direction: column;
+    row-gap: 3rem;
+    text-align: center;
+}
+
+.nav__link{
+    color: var(--first-color-light);
+    font-weight: var(--font-semi-bold);
+    letter-spacing: 3px;
+    transition: color .3s;
+}
+
+.nav__link:hover{
+    color: var(--white-color);
+}
+
+.nav__close{
+    position: absolute;
+    top: 1.15rem;
+    right: 1.5rem;
+}
+
+/* Show menu */
+.show-menu{
+    right: 0;
+}
+
+/*============== FORMULAIRE ==============*/
+.commande{
+    background: linear-gradient(to right, hsl(0, 0%, 60%), hsl(0, 0%, 0%));
+    border-radius: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+    position: relative;
+    overflow: hidden;
+    width: 768px;
+    max-width: 100%;
+    min-height: 460px;
+}
+
+/*.toggle-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10rem;
+}*/
+
+.commande button{
+    background-color: var(--first-color);
+    color: var(--white-color);
+    letter-spacing: 3px;
+    border: 1px solid var(--first-color-light);
+    padding: 1rem 1.5rem;
+    justify-self: center;
+    font-size: var(--small-font-size);
+    font-weight: var(--font-semi-bold);
+    display: inline-flex;
+    align-items: center;
+    column-gap: 1.5rem;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: border-color .4s;
+}
+
+.commande button:hover{
+    border-color: var(--white-color);
+}
+
+.commande p{
+    line-height: 10px;
+    margin: 20px 0;
+}
+
+.commande form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 0 40px;
+    height: 60vh;
+}
+
+.commande input{
+    margin-top: 10rem;
+    background-color: var(--first-color-lighten);
+    border: none;
+    margin: 8px 0;
+    padding: 10px 15px;
+    font-size: var(--normal-font-size);
+    border-radius: 8px;
+    width: 100%;
+    outline: none;
+}
+
+.commande input::placeholder{
+    color: var(--white-color);
+}
+
+.cmd-title{
+    margin-top: -8rem;
+}
+
+.commande.active .cmd{
+    transform: translateX(100%);
+}
+.cmd{
+    margin-top: 10rem;
+}
+
+/*======== BREAKPONTS ========*/
+/* For small devices*/
+@media screen and (max-width: 330px){
+    .container{
+        margin-inline: 1rem;
+    }
+
+
+} 
+
+/* For medium devices */
+@media screen and (min-width: 768px){
+    .nav__menu{
+        width: 50%;
+    }
+}
+
+/*For large devices */
+@media screen and (min-width: 1152px){
+    .container{
+        margin-inline: auto;
+    }
+
+    .nav{
+        height: calc(var(--header-height) + 2rem);
+    }
+    .nav__toggle,
+    .nav__close{
+        display: none;
+    }
+    .nav__menu{
+        width: 100%;
+    }
+    .nav__list{
+        flex-direction: row;
+        justify-content: center;
+        column-gap: 4rem;
+    }
+    .nav__actions{
+        font-size: 1.5rem;
+        column-gap: 1rem;
+    }
+}
